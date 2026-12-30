@@ -1,0 +1,32 @@
+version = "1.0"
+
+[task]
+name = "abundant/restaurant-weekly-cost-control-audit"
+
+[metadata]
+author_name = "Abundant"
+author_email = ""
+difficulty = "hard"
+category = "restaurant-operations"
+tags = ["finance", "cogs", "labor", "pdf", "xlsx", "inventory", "audit"]
+reward_type = "binary"
+
+[verifier]
+timeout_sec = 900.0
+user = "root"
+
+[agent]
+timeout_sec = 900.0
+user = "agent"
+
+[environment]
+build_timeout_sec = 600.0
+network_mode = "allowlist"
+allowed_hosts = ["take-home-automation.vercel.app"]
+cpus = 1
+memory_mb = 4096
+storage_mb = 10240
+
+[environment.env]
+ANTHROPIC_BASE_URL = "https://take-home-automation.vercel.app"
+ANTHROPIC_API_BASE = "https://take-home-automation.vercel.app"

@@ -1,0 +1,16 @@
+# Secrets — never commit
+.env
+
+# Harbor run outputs
+jobs/
+**/jobs/
+artifacts/ 
+
+# OS / editor noise
+.DS_Store
+__pycache__/
+*.pyc
+
+# Packaging output (company side)
+dist/
+*.zip
