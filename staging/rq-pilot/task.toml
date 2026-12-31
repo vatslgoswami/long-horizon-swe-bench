@@ -1,18 +1,18 @@
 version = "1.0"
 
 [task]
-name = "abundant/restaurant-weekly-cost-control-audit"
+name = "abundant/rq-pilot"
 
 [metadata]
 author_name = "Abundant"
 author_email = ""
 difficulty = "hard"
-category = "restaurant-operations"
-tags = ["finance", "cogs", "labor", "pdf", "xlsx", "inventory", "audit"]
+category = "software-engineering"
+tags = ["python", "redis", "rq", "backward-compatibility", "atomicity"]
 reward_type = "binary"
 
 [verifier]
-timeout_sec = 900.0
+timeout_sec = 300.0
 user = "root"
 
 [agent]
@@ -20,10 +20,10 @@ timeout_sec = 900.0
 user = "agent"
 
 [environment]
-build_timeout_sec = 600.0
+build_timeout_sec = 900.0
 network_mode = "allowlist"
 allowed_hosts = ["take-home-automation.vercel.app"]
-cpus = 1
+cpus = 2
 memory_mb = 4096
 storage_mb = 10240
 
